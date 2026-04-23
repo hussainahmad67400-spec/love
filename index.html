@@ -1,35 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Will you be my Valentine? 💕</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Husna 💜 My Person</title>
+    <meta name="description" content="A very important question for you">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="hearts-bg"></div>
 
-    <div class="container">
-        <h1>Will you be my Valentine? 💕</h1>
+    <div id="petals-bg"></div>
 
-        <div class="gif-container">
-            <img id="cat-gif" src="https://media.tenor.com/EBV7OT7ACfwAAAAj/u-u-qua-qua-u-quaa.gif" alt="cute character">
-        </div>
+    <main class="page-layout">
 
-        <div class="buttons">
-            <button id="yes-btn" onclick="handleYesClick()">Yes</button>
-            <button id="no-btn" onclick="handleNoClick()">No</button>
-        </div>
-        <div id="tease-toast"></div>
-    </div>
+        <!-- LEFT: romantic poetry panel -->
+        <aside class="deco-panel">
+            <div class="deco-inner">
+                <div class="deco-ornament top">✦</div>
+                <div class="deco-line"></div>
+                <div class="deco-quote">
+                    <span>One smile from you<br>and I forget everything else</span>
+                </div>
+                <div class="deco-line"></div>
+                <div class="deco-ornament">✦ ✦ ✦</div>
+                <div class="deco-line"></div>
+                <div class="deco-quote small">
+                    <span>You are my favourite<br>notification, person &amp; chaos</span>
+                </div>
+                <div class="deco-line"></div>
+                <div class="deco-ornament">✦</div>
+            </div>
+        </aside>
+
+        <!-- CENTER: main card -->
+        <section class="card">
+
+            <div class="card-top-bar">
+                <span class="top-bar-gem">◆</span>
+                <span class="top-bar-text">A Very Important Question 💜</span>
+                <span class="top-bar-gem">◆</span>
+            </div>
+
+            <h1 class="urdu-title">Husna… My Parkha 🌸</h1>
+            <p class="urdu-subtitle">Think carefully 😏 (but we both know the answer lol)</p>
+
+            <div class="gif-wrap">
+                <div class="gif-halo"></div>
+                <img id="cat-gif"
+                     src="https://media.tenor.com/EBV7OT7ACfwAAAAj/u-u-qua-qua-u-quaa.gif"
+                     alt="cute character">
+            </div>
+
+            <div class="question-wrap">
+                <p class="question-urdu">
+                    Do you love me<br>
+                    <em class="q-highlight">for real for real?</em><br>
+                    💜
+                </p>
+            </div>
+
+            <div class="btn-row">
+                <button id="yes-btn" onclick="handleYesClick()">Yes, obviously! 🥰</button>
+                <button id="no-btn" onclick="handleNoClick()">No</button>
+            </div>
+
+            <div id="tease-toast"></div>
+
+        </section>
+
+        <!-- RIGHT: love stats panel -->
+        <aside class="stats-panel">
+            <p class="stats-title">Husna's Stats 💜</p>
+            <div class="stat-item">
+                <span class="stat-label">✨ Prettiness</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:100%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">🧠 Brains</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:98%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">💜 Heart of Gold</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:100%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">👑 My Whole World</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:100%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">😂 Makes Me Laugh</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:95%"></div></div>
+            </div>
+            <p class="stats-footer">Made by your idiot 💜</p>
+        </aside>
+
+    </main>
+
+    <button id="music-toggle" onclick="toggleMusic()" title="Toggle music">🎵</button>
 
     <audio id="bg-music" loop autoplay muted>
         <source src="music/beabadoobee - Glue Song (Lyrics).mp3" type="audio/mpeg">
     </audio>
-
-    <button id="music-toggle" onclick="toggleMusic()" title="Toggle music">🔊</button>
 
     <script src="script.js"></script>
 </body>

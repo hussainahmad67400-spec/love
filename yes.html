@@ -1,32 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yay! 🎉</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>She said YES! 💜🎉</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
 </head>
 <body>
-    <div class="hearts-bg"></div>
 
-    <div class="container yes-container">
-        <h1 class="yes-title">Knew you would say yes! 🎉</h1>
+    <div id="petals-bg"></div>
 
-        <div class="gif-container">
-            <img id="cat-gif" src="https://media.tenor.com/eNHbizSfVb0AAAAj/lovemode-cute.gif" alt="celebrating">
-        </div>
+    <main class="page-layout">
 
-        <p class="yes-message">You just made me the happiest person! 💕</p>
-    </div>
+        <!-- LEFT: romantic quotes -->
+        <aside class="deco-panel">
+            <div class="deco-inner">
+                <div class="deco-ornament top">✦</div>
+                <div class="deco-line"></div>
+                <div class="deco-quote">
+                    <span>She said yes and<br>my whole world lit up</span>
+                </div>
+                <div class="deco-line"></div>
+                <div class="deco-ornament">✦ ✦ ✦</div>
+                <div class="deco-line"></div>
+                <div class="deco-quote small">
+                    <span>I'm the luckiest idiot<br>in the whole universe<br>because you're mine 💜</span>
+                </div>
+                <div class="deco-line"></div>
+                <div class="deco-ornament">✦</div>
+            </div>
+        </aside>
+
+        <!-- CENTER: yes card -->
+        <section class="card">
+
+            <div class="yes-card-top">
+                <span>💜 I knew you would say yes 💜</span>
+            </div>
+
+            <h1 class="yes-title">Husna Said YES! 🎊</h1>
+
+            <div class="gif-wrap">
+                <div class="gif-halo"></div>
+                <img id="cat-gif"
+                     src="https://media.tenor.com/eNHbizSfVb0AAAAj/lovemode-cute.gif"
+                     alt="celebrating">
+            </div>
+
+            <p class="yes-message">
+                You just made me the happiest person alive 😭💜<br>
+                You are my <em>first, last and everything in between</em><br>
+                I love you so much Parkha, it's honestly embarrassing 💜
+            </p>
+
+            <div class="certificate-badge">
+                💜 &nbsp; Official Declaration — We are both absolutely down bad for each other
+            </div>
+
+        </section>
+
+        <!-- RIGHT: love stats -->
+        <aside class="stats-panel">
+            <p class="stats-title">Husna's Stats 💜</p>
+            <div class="stat-item">
+                <span class="stat-label">✨ Prettiness</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:100%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">🧠 Brains</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:98%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">💜 Heart of Gold</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:100%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">👑 My Whole World</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:100%"></div></div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">🎉 Proof of Love</span>
+                <div class="stat-bar-bg"><div class="stat-bar" style="width:100%"></div></div>
+            </div>
+            <p class="stats-footer">Made by your idiot 💜</p>
+        </aside>
+
+    </main>
+
+    <button id="music-toggle" onclick="toggleMusic()" title="Toggle music">🎵</button>
 
     <audio id="bg-music" loop>
         <source src="music/beabadoobee - Glue Song (Lyrics).mp3" type="audio/mpeg">
     </audio>
-
-    <button id="music-toggle" onclick="toggleMusic()" title="Toggle music">🔊</button>
 
     <script src="yes-script.js"></script>
 </body>
